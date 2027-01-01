@@ -2863,7 +2863,7 @@
      <h1 class="question-prompt">${friendStem(item.prompt, "review")}</h1>
      ${bonus ? `<p class="bonus-review-answer">你猜的 <strong>${esc(chosen || "已跳过")}</strong></p><p class="bonus-review-answer">TA 会选 <strong>${esc(item.answer)}</strong></p>` : choices(item, chosen, "review")}</section>
      ${bonus ? `<p class="review-caption">正题猜中 ${baseScoreFor(attempt)} / 10，${correct ? "附加题答对，最终 100 分。" : "保留正题分数。"}</p>` : ""}
-     ${questionActions(bonus || (i === 9 && !q.bonus) ? "回到成绩单" : i === 9 ? "查看附加题" : "下一题", bonus || (i === 9 && !q.bonus) ? "result" : "next", false, "红色是猜错的，绿色是猜中的")}`;
+     ${questionActions(bonus || (i === 9 && !q.bonus) ? "回到成绩单" : i === 9 ? "查看附加题" : "下一题", bonus || (i === 9 && !q.bonus) ? "result" : "next", false, "粉色是猜错的，绿色是猜中的")}`;
   }
   function libTime(value) {
     const d = new Date(Number(value) || 0);
