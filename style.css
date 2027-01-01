@@ -1762,3 +1762,14 @@ body.neu-toast-reserved .sheet > .sheet-footer-actions { flex: none; }
   .option-preset-list:not(.preset-grid) .option-preset { min-height: 30px; padding-block: 3px; line-height: 1.25; }
   [data-page=home] .home-mascots .avatar { width: 36px; }
 }
+
+/* Read-only review options are divs, unlike the interactive answer buttons. */
+div.choice:not(.review-right):not(.review-wrong) {
+  background: var(--nb-base) !important;
+  border: 0 !important;
+  border-radius: 18px !important;
+  box-shadow: var(--down-sm) !important;
+  color: var(--muted) !important;
+  font-weight: 400 !important;
+  letter-spacing: .03em;
+}
