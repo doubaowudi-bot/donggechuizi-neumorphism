@@ -1701,3 +1701,64 @@ label.choice:has(input:focus-visible) { outline: 3px solid var(--primary); outli
   [data-page=ladder] .ticket-head { gap: 5px; }
   [data-page=ladder] .ticket-head .badge { padding-inline: 8px !important; }
 }
+
+/* Neumorphic toast avoids content */
+#toast.neu-toast-compact {
+  padding: 5px 14px;
+  font-size: .8125rem;
+  line-height: 1.3;
+}
+body.neu-toast-reserved #app::after {
+  content: "";
+  display: block;
+  flex: none;
+  height: var(--neu-toast-space);
+  order: 2;
+}
+body.neu-toast-reserved #app .app-footer { order: 1; }
+.neu-toast-spacer {
+  display: block;
+  flex: none;
+  height: var(--neu-toast-space);
+  width: 100%;
+}
+.view.neu-toast-fitted {
+  transform: scale(var(--neu-toast-scale));
+  transform-origin: top center;
+  flex: none;
+}
+#toast.neu-toast-compact { padding: 5px 14px; font-size: .8125rem; line-height: 1.3; }
+#toast { text-align: center; box-sizing: border-box; line-height: 1.35; z-index: 20; }
+
+/* Improve separation between controls on short phones */
+@media (max-height: 680px) {
+  #screen { margin-bottom: 6px; }
+  .view { padding-bottom: 4px; }
+  [data-page=home] { padding-bottom: 4px; }
+  .home-actions { gap: 10px; margin-top: auto; padding-top: 6px; }
+  [data-page=home] .home-mascots .avatar { width: 30px; }
+  [data-page=home] .title-row { gap: 2px; }
+  [data-page=home] .demo-paper { padding-block: 4px; }
+  .post-actions, .post-actions .ladder-pair, .ladder-pair { gap: 8px; }
+  .post-actions { padding-bottom: 2px; }
+  .ladder { gap: 3px; padding: 5px !important; }
+  .tier { min-height: 25px; margin-block: 0; }
+  .choices { gap: 8px; }
+  .choice:not(.review-right):not(.review-wrong) { padding-block: 2px; }
+  .question-tools { margin-top: 6px; padding-top: 6px; }
+  .preset-chips { gap: 8px; margin-top: 6px; }
+  .preset-chip { min-height: 32px; }
+  .bonus-paper .tool-btn { margin-top: 8px; }
+  .option-preset-list { gap: 8px; }
+  .option-preset { min-height: 30px; padding-block: 2px; }
+  .sheet-pinned { margin-top: 6px; padding-top: 4px; gap: 8px; }
+  .bonus-result { margin-top: 8px; }
+  .post-actions .primary, .post-actions .secondary { min-height: 40px; padding-block: 4px; }
+}
+body.neu-toast-reserved .sheet > .sheet-body { flex: 0 1 auto; min-height: 0; }
+body.neu-toast-reserved .sheet > .sheet-footer-actions { flex: none; }
+@media (max-height: 680px) {
+  .sheet-body:has(.option-preset-list) > .sheet-note { font-size: .75rem; line-height: 1.3; margin: 2px 0 6px; }
+  .option-preset-list:not(.preset-grid) .option-preset { min-height: 30px; padding-block: 3px; line-height: 1.25; }
+  [data-page=home] .home-mascots .avatar { width: 36px; }
+}
